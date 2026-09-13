@@ -1,3 +1,21 @@
+<p align="center">
+  <sub>
+    <b>English</b> ·
+    <a href="Installation.zh">简体中文</a> ·
+    <a href="Installation.tr">Türkçe</a> ·
+    <a href="Installation.de">Deutsch</a> ·
+    <a href="Installation.fr">Français</a> ·
+    <a href="Installation.sv">Svenska</a> ·
+    <a href="Installation.it">Italiano</a> ·
+    <a href="Installation.pt">Português</a> ·
+    <a href="Installation.es">Español</a> ·
+    <a href="Installation.ar">العربية</a> ·
+    <a href="Installation.hi">हिन्दी</a> ·
+    <a href="Installation.ja">日本語</a> ·
+    <a href="Installation.ko">한국어</a>
+  </sub>
+</p>
+
 # Installation
 
 ## Requirements

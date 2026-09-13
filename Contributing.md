@@ -1,3 +1,21 @@
+<p align="center">
+  <sub>
+    <b>English</b> ·
+    <a href="Contributing.zh">简体中文</a> ·
+    <a href="Contributing.tr">Türkçe</a> ·
+    <a href="Contributing.de">Deutsch</a> ·
+    <a href="Contributing.fr">Français</a> ·
+    <a href="Contributing.sv">Svenska</a> ·
+    <a href="Contributing.it">Italiano</a> ·
+    <a href="Contributing.pt">Português</a> ·
+    <a href="Contributing.es">Español</a> ·
+    <a href="Contributing.ar">العربية</a> ·
+    <a href="Contributing.hi">हिन्दी</a> ·
+    <a href="Contributing.ja">日本語</a> ·
+    <a href="Contributing.ko">한국어</a>
+  </sub>
+</p>
+
 # Contributing
 
 Read

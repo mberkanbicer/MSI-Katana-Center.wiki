@@ -1,3 +1,21 @@
+<p align="center">
+  <sub>
+    <b>English</b> ·
+    <a href="D-Bus-API.zh">简体中文</a> ·
+    <a href="D-Bus-API.tr">Türkçe</a> ·
+    <a href="D-Bus-API.de">Deutsch</a> ·
+    <a href="D-Bus-API.fr">Français</a> ·
+    <a href="D-Bus-API.sv">Svenska</a> ·
+    <a href="D-Bus-API.it">Italiano</a> ·
+    <a href="D-Bus-API.pt">Português</a> ·
+    <a href="D-Bus-API.es">Español</a> ·
+    <a href="D-Bus-API.ar">العربية</a> ·
+    <a href="D-Bus-API.hi">हिन्दी</a> ·
+    <a href="D-Bus-API.ja">日本語</a> ·
+    <a href="D-Bus-API.ko">한국어</a>
+  </sub>
+</p>
+
 # D-Bus API
 
 - Bus name: `org.msilinux.Center`

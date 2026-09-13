@@ -1,3 +1,21 @@
+<p align="center">
+  <sub>
+    <b>English</b> ·
+    <a href="Hardware-Support.zh">简体中文</a> ·
+    <a href="Hardware-Support.tr">Türkçe</a> ·
+    <a href="Hardware-Support.de">Deutsch</a> ·
+    <a href="Hardware-Support.fr">Français</a> ·
+    <a href="Hardware-Support.sv">Svenska</a> ·
+    <a href="Hardware-Support.it">Italiano</a> ·
+    <a href="Hardware-Support.pt">Português</a> ·
+    <a href="Hardware-Support.es">Español</a> ·
+    <a href="Hardware-Support.ar">العربية</a> ·
+    <a href="Hardware-Support.hi">हिन्दी</a> ·
+    <a href="Hardware-Support.ja">日本語</a> ·
+    <a href="Hardware-Support.ko">한국어</a>
+  </sub>
+</p>
+
 # Hardware Support
 
 ## Supported devices

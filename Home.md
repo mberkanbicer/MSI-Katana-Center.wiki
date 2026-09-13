@@ -1,3 +1,21 @@
+<p align="center">
+  <sub>
+    <b>English</b> ·
+    <a href="Home.zh">简体中文</a> ·
+    <a href="Home.tr">Türkçe</a> ·
+    <a href="Home.de">Deutsch</a> ·
+    <a href="Home.fr">Français</a> ·
+    <a href="Home.sv">Svenska</a> ·
+    <a href="Home.it">Italiano</a> ·
+    <a href="Home.pt">Português</a> ·
+    <a href="Home.es">Español</a> ·
+    <a href="Home.ar">العربية</a> ·
+    <a href="Home.hi">हिन्दी</a> ·
+    <a href="Home.ja">日本語</a> ·
+    <a href="Home.ko">한국어</a>
+  </sub>
+</p>
+
 # MSI Katana Center
 
 Linux-native, open-source hardware management for MSI laptops. Developed

@@ -1,3 +1,21 @@
+<p align="center">
+  <sub>
+    <b>English</b> ·
+    <a href="FAQ-and-Troubleshooting.zh">简体中文</a> ·
+    <a href="FAQ-and-Troubleshooting.tr">Türkçe</a> ·
+    <a href="FAQ-and-Troubleshooting.de">Deutsch</a> ·
+    <a href="FAQ-and-Troubleshooting.fr">Français</a> ·
+    <a href="FAQ-and-Troubleshooting.sv">Svenska</a> ·
+    <a href="FAQ-and-Troubleshooting.it">Italiano</a> ·
+    <a href="FAQ-and-Troubleshooting.pt">Português</a> ·
+    <a href="FAQ-and-Troubleshooting.es">Español</a> ·
+    <a href="FAQ-and-Troubleshooting.ar">العربية</a> ·
+    <a href="FAQ-and-Troubleshooting.hi">हिन्दी</a> ·
+    <a href="FAQ-and-Troubleshooting.ja">日本語</a> ·
+    <a href="FAQ-and-Troubleshooting.ko">한국어</a>
+  </sub>
+</p>
+
 # FAQ & Troubleshooting
 
 ## Is this safe to use on my laptop?

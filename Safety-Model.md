@@ -1,3 +1,21 @@
+<p align="center">
+  <sub>
+    <b>English</b> ·
+    <a href="Safety-Model.zh">简体中文</a> ·
+    <a href="Safety-Model.tr">Türkçe</a> ·
+    <a href="Safety-Model.de">Deutsch</a> ·
+    <a href="Safety-Model.fr">Français</a> ·
+    <a href="Safety-Model.sv">Svenska</a> ·
+    <a href="Safety-Model.it">Italiano</a> ·
+    <a href="Safety-Model.pt">Português</a> ·
+    <a href="Safety-Model.es">Español</a> ·
+    <a href="Safety-Model.ar">العربية</a> ·
+    <a href="Safety-Model.hi">हिन्दी</a> ·
+    <a href="Safety-Model.ja">日本語</a> ·
+    <a href="Safety-Model.ko">한국어</a>
+  </sub>
+</p>
+
 # Safety Model
 
 MSI Katana Center controls hardware through the embedded controller
